@@ -44,9 +44,8 @@ This project was developed as a **mini-project** for training at **Aesthetix Edu
 2. **Create a virtual environment**
 
    ```bash
-   python -m venv venv
-   source venv/bin/activate  # Linux/Mac
-   venv\Scripts\activate     # Windows
+   python -m venv ev
+
    ```
 
 
